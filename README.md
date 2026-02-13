@@ -1,8 +1,8 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+<h1 align="left">Hugo Soares</h1>
 
 ###
 
-<p align="left">My name is Hugo Soares and I'm a college student (Software engineer) from University of Minho</p>
+<p align="left">I'm a college student (Software engineer) from University of Minho</p>
 
 ###
 
