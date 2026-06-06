@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">🔭 I’m currently working on Real State Project<br><br>    🌱 I’m currently learning C/C++/C#/Java/JS<br><br>    🤝 I’m looking for help with a mobile app I'm developing</p>
+<p align="left">🔭 I’m currently working on Real State Project<br><br>    🌱 I’m currently learning C/C++/C#/Java/JS<br><br></p>
 
 ###
 
