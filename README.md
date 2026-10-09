@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">I'm a college student (Software engineer) from University of Minho</p>
+<p align="left">I'm a Software Engineer Graduate from University of Minho, taking a masters in Cybersecurity</p>
 
 ###
 
@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">🔭 I’m currently working on Real State Project<br><br>    🌱 I’m currently learning C/C++/C#/Java/JS<br><br></p>
+<p align="left">🔭 I’m currently working on Duatborn an indie game i'm developing<br><br></p>
 
 ###
 
