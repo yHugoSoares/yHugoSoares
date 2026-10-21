@@ -46,10 +46,14 @@
 
 ### 📊 GitHub Activity
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yHugoSoares&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&hide_border=false" alt="GitHub Stats" height="155" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yHugoSoares&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false" alt="Top Languages" height="155" />
-</div>
+<p align="center">
+  <a href="https://github.com/yHugoSoares">
+    <img src="https://streak-stats.demolab.com?user=yhugosoares&theme=vue-dark&hide_border=true" alt="yhugosoares's Streak" />
+  </a>
+  <a href="https://github.com/yHugoSoares">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yhugosoares&theme=vue-dark&show_icons=true&hide_border=true&layout=compact" alt="yhugosoares's Top Languages" />
+  </a>
+</p>
 
 ---
 
